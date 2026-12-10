@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="300" viewBox="0 0 1020 300" role="img" aria-labelledby="title description">
+  <title id="title">SpinalNet Project</title>
+  <desc id="description">Image classification with two alternative heads. Image dataset, Feature backbone, Feature vector, Original head, SpinalNet head, Class prediction.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0l7 3.5L0 7z" fill="#7dd3fc"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, sans-serif; }
+      .label { font-size: 15px; font-weight: 700; fill: #f1f5f9; text-anchor: middle; }
+      .detail { font-size: 12px; fill: #bed3e8; text-anchor: middle; }
+      .edge { fill: none; stroke: #7dd3fc; stroke-width: 2; }
+    </style>
+  </defs>
+  <rect width="1020" height="300" rx="18" fill="#0f1d30"/>
+  <rect x="30" y="27" width="32" height="4" rx="2" fill="#67e8f9"/>
+  <text x="30" y="62" fill="#f1f5f9" font-size="28" font-weight="700">SpinalNet Project</text>
+  <text x="30" y="85" fill="#bed3e8" font-size="15">Image classification with two alternative heads</text>
+  <path d="M198 187H220" marker-end="url(#arrow)" class="edge"/>
+  <path d="M396 187H418" marker-end="url(#arrow)" class="edge"/>
+  <path d="M594 187H609V140H616" marker-end="url(#arrow)" class="edge"/>
+  <path d="M594 187H609V233H616" marker-end="url(#arrow)" class="edge"/>
+  <path d="M792 140H807V187H814" marker-end="url(#arrow)" class="edge"/>
+  <path d="M792 233H807V187H814" marker-end="url(#arrow)" class="edge"/>
+  <rect x="30" y="158" width="168" height="58" rx="9" fill="#182b42" stroke="#49627d"/>
+  <text x="114" y="182" class="label">Image dataset</text>
+  <text x="114" y="201" class="detail">CIFAR-100 / smoke</text>
+  <rect x="228" y="158" width="168" height="58" rx="9" fill="#182b42" stroke="#49627d"/>
+  <text x="312" y="182" class="label">Feature backbone</text>
+  <text x="312" y="201" class="detail">ResNet · VGG · ViT</text>
+  <rect x="426" y="158" width="168" height="58" rx="9" fill="#164e63" stroke="#67e8f9"/>
+  <text x="510" y="182" class="label">Feature vector</text>
+  <text x="510" y="201" class="detail">Backbone output</text>
+  <rect x="624" y="111" width="168" height="58" rx="9" fill="#182b42" stroke="#49627d"/>
+  <text x="708" y="135" class="label">Original head</text>
+  <text x="708" y="154" class="detail">Backbone classifier</text>
+  <rect x="624" y="204" width="168" height="58" rx="9" fill="#182b42" stroke="#49627d"/>
+  <text x="708" y="228" class="label">SpinalNet head</text>
+  <text x="708" y="247" class="detail">Alternating halves · 4 stages</text>
+  <rect x="822" y="158" width="168" height="58" rx="9" fill="#164e63" stroke="#67e8f9"/>
+  <text x="906" y="182" class="label">Class prediction</text>
+  <text x="906" y="201" class="detail">Train · validate · test</text>
+</svg>
